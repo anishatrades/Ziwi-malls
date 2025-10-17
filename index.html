@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ziwi Malls</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navbar -->
+<header id="navbar">
+    <div class="navbar">
+        <div class="logo">Ziwi Malls</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#stores">Stores</a>
+            <a href="#offers">Offers</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <h1>Welcome to Ziwi Malls</h1>
+    <p>Your ultimate destination for shopping, deals, and entertainment.</p>
+    <button>Explore Now</button>
+</section>
+
+<!-- Featured Stores -->
+<section class="section" id="stores">
+    <h2>Featured Stores</h2>
+    <div class="stores">
+        <div class="store-card"><img src="images/store1.jpg" alt="Store 1"><h3>Store 1</h3></div>
+        <div class="store-card"><img src="images/store2.jpg" alt="Store 2"><h3>Store 2</h3></div>
+        <div class="store-card"><img src="images/store3.jpg" alt="Store 3"><h3>Store 3</h3></div>
+        <div class="store-card"><img src="images/store4.jpg" alt="Store 4"><h3>Store 4</h3></div>
+    </div>
+</section>
+
+<!-- Offers -->
+<section class="offers" id="offers">
+    <h2>Special Offers & Deals</h2>
+    <p>Don't miss out on amazing discounts and exclusive promotions available in Ziwi Malls today!</p>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Ziwi Malls</h2>
+    <p>Ziwi Malls brings you a modern shopping experience with a wide variety of stores, exciting offers, and a comfortable environment for everyone. Whether you're shopping for fashion, electronics, or food, Ziwi Malls is your go-to destination for quality and convenience.</p>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <p>&copy; 2025 Ziwi Malls. All Rights Reserved.</p>
+    <p>Follow us: <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a></p>
+</footer>
+
+<script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const header = document.getElementById('navbar');
+        if(window.scrollY > 50){ header.classList.add('scrolled'); }
+        else { header.classList.remove('scrolled'); }
+    });
+</script>
+</body>
+</html>
