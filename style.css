@@ -1,89 +1,94 @@
-* {
-    margin: 0; padding: 0; box-sizing: border-box;
-    font-family: 'Roboto', sans-serif;
-}
 body {
-    line-height: 1.6;
-    background: #f5f5f5;
-    color: #333;
-    scroll-behavior: smooth;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    color: #fff;
+    text-align: center;
 }
-/* Navbar */
+
 header {
-    background: #fff;
-    padding: 20px 50px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    transition: 0.3s;
+    background: #292945;
+    padding: 20px;
+    font-size: 1.5rem;
 }
-header.scrolled {
-    background: #ff4b2b;
-    color: #fff;
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #2c2c4a;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
 }
-.navbar {
+
+.game h2 {
+    margin-bottom: 30px;
+}
+
+.colors {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 20px;
 }
-.navbar a {
-    color: inherit;
-    text-decoration: none;
-    margin-left: 20px;
-    font-weight: 500;
-    transition: 0.3s;
-}
-.navbar a:hover {
-    color: #fff;
-}
-.logo {
-    font-size: 1.8rem;
-    font-weight: 700;
-    color: #ff4b2b;
-    transition: 0.3s;
-}
-header.scrolled .logo { color: #fff; }
-/* Hero Section */
-.hero {
-    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/hero.jpg') no-repeat center center/cover;
-    height: 600px;
+
+.color-box {
+    background: #3b3b6b;
+    width: 120px;
+    height: 150px;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: #fff;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
+    transition: transform 0.3s;
 }
-.hero h1 { font-size: 3rem; margin-bottom: 20px; transform: translateY(-50px); opacity: 0; animation: slideIn 1s forwards 0.3s; }
-.hero p { font-size: 1.2rem; margin-bottom: 30px; transform: translateY(-50px); opacity: 0; animation: slideIn 1s forwards 0.6s; }
-.hero button { padding: 15px 30px; font-size: 1rem; border: none; background: #ff4b2b; color: #fff; cursor: pointer; border-radius: 5px; transition: 0.3s; transform: translateY(-50px); opacity: 0; animation: slideIn 1s forwards 0.9s; }
-.hero button:hover { background: #ff6b4b; }
-@keyframes slideIn { to { transform: translateY(0); opacity: 1; } }
-/* Sections */
-.section { padding: 80px 50px; }
-.section h2 { text-align: center; font-size: 2.2rem; margin-bottom: 50px; color: #333; }
-/* Featured Stores */
-.stores { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
-.store-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; position: relative; }
-.store-card img { width: 100%; display: block; transition: transform 0.5s; }
-.store-card:hover img { transform: scale(1.1); }
-.store-card h3 { padding: 15px; font-size: 1.2rem; text-align: center; }
-.store-card:hover { transform: translateY(-10px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
-/* Offers */
-.offers { background: #ff4b2b; color: #fff; padding: 50px; border-radius: 10px; text-align: center; transform: translateY(50px); opacity: 0; animation: fadeUp 1s forwards 0.5s; }
-.offers h2 { margin-bottom: 20px; }
-.offers p { font-size: 1.1rem; }
-@keyframes fadeUp { to { transform: translateY(0); opacity: 1; } }
-/* About */
-.about { text-align: center; padding: 50px; }
-.about h2 { margin-bottom: 20px; }
-.about p { max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: #555; }
-/* Footer */
-footer { background: #333; color: #fff; padding: 30px 50px; text-align: center; transition: 0.3s; }
-footer a { color: #ff4b2b; text-decoration: none; margin: 0 10px; transition: 0.3s; }
-footer a:hover { text-decoration: underline; }
-/* Responsive */
-@media(max-width:768px){ .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; } }
+
+.color-box:hover {
+    transform: scale(1.1);
+}
+
+.color-box img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.color-box p {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.red {
+    border: 2px solid red;
+}
+
+.green {
+    border: 2px solid lime;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    margin-top: 20px;
+    cursor: pointer;
+    background: #ff6347;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4500;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
